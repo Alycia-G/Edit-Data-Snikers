@@ -1,0 +1,5 @@
+id_commande,client,email,produit,prix,date_commande
+101,Lucas Martin,lucas.martin@gmail.com,Air Max 90,120.5,2026-11-12
+102,Sarah Connor,sarah@yahoo.fr,Jordan 1,180.0,2026-11-13
+103,Ines Benali,non renseigné,Dunk Low,110.0,2026-11-14
+105,Chloé Petit,chloe.petit@gmail.com,Air Max 90,120.5,2026-11-16

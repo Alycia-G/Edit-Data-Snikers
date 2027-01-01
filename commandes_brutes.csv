@@ -1,0 +1,9 @@
+id_commande;client;email;produit;prix;date_commande
+101; Lucas Martin ;LUCAS.MARTIN@gmail.com;Air Max 90;120,50 €;2026-11-12
+102;Sarah Connor;sarah@yahoo.fr;Jordan 1;180 €;13/11/2026
+101; Lucas Martin ;LUCAS.MARTIN@gmail.com;Air Max 90;120,50 €;2026-11-12
+103;Ines Benali;;Dunk Low;110€;2026-11-14
+104;Tom Dupuis;tom.dupuis@outlook.com;Air Force 1;-95 €;2026-11-15
+105; chloé petit;chloe.petit@gmail.com ;air max 90;120.50;16/11/2026
+106;;inconnu@test.com;Jordan 1;180 €;2026-11-17
+107;Karim Benzema;karim@foot.fr;Yeezy 350;;2026-11-18
